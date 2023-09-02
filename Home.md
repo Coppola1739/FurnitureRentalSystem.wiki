@@ -6,6 +6,8 @@
 
 Use this link to get to the product backlog: https://docs.google.com/spreadsheets/d/1_DAWakD4_CorQXX2k1yLxnzNyIu_hYjQIowNZ7ucD6s/edit?usp=sharing
 
+Click [here](https://docs.google.com/spreadsheets/d/1Quf6sAhdMqScTjF5nAT_12huljlEL9DA/edit?usp=sharing&ouid=100621028042231162301&rtpof=true&sd=true) for the user stories. 
+
 ## Members:
 
 Larry Jones- ljones48@my.westga.edu
