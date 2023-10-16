@@ -8,6 +8,11 @@ Use [this link](https://docs.google.com/spreadsheets/d/1_DAWakD4_CorQXX2k1yLxnzN
 
 Click [here](https://docs.google.com/spreadsheets/d/1Quf6sAhdMqScTjF5nAT_12huljlEL9DA/edit?usp=sharing&ouid=100621028042231162301&rtpof=true&sd=true) for the user stories. 
 
+## Iteration 2
+Login: estimated time: 3 hrs, actual time 5 hours
+Register: estimated time: 4 hrs, actual time 5 hours
+Alter: estimated time: 4 hrs, actual time 5 hours
+
 ## Members:
 
 Larry Jones- ljones48@my.westga.edu
