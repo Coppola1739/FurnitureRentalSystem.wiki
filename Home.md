@@ -13,6 +13,11 @@ Login: estimated time: 3 hrs, actual time 5 hours
 Register: estimated time: 4 hrs, actual time 5 hours
 Alter: estimated time: 4 hrs, actual time 5 hours
 
+## Iteration 3
+Fixing Alter User:  
+  Est Time: 1hr, Act. Time 6 hrs  
+
+
 ## Members:
 
 Larry Jones- ljones48@my.westga.edu
