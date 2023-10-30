@@ -16,10 +16,13 @@ Alter: estimated time: 4 hrs, actual time 5 hours
 ## Iteration 3
 Fixing Alter User  
   Est Time: 1 hr, Act. Time 6 hrs  
+
 Searching Rental Furniture  
   Est Time: 6 hrs, Act. Time 4 hrs
+
 Fixing Member Registration
   Est Time: 1 hrs, Act. Time 1 brs
+
 Add Rental
   Est Time: 8hrs, Act. Time 10 hrs
 
