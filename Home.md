@@ -21,10 +21,19 @@ Searching Rental Furniture
   Est Time: 6 hrs, Act. Time 4 hrs
 
 Fixing Member Registration
-  Est Time: 1 hrs, Act. Time 1 brs
+  Est Time: 1 hrs, Act. Time 1 hrs
 
 Add Rental
   Est Time: 8hrs, Act. Time 10 hrs
+
+Search for member:
+  Est Time: 3 hours, Act. Time 5 hrs
+
+Log Out:
+  Est Time: 1 hour, Act. Time 1 hr
+
+Landing Page: 
+  Est Time: 3 hours, Act. Time 5 hrs
 
 ## Members:
 
