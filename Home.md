@@ -35,7 +35,7 @@ Log Out:
 Landing Page: 
   Est Time: 3 hours, Act. Time 5 hrs
 
-##Final Demo
+## Final Demo
 Nic:
 Adding to Furniture quantity after return:
   Est Time: 3 hours, Act. Time 3 hrs
