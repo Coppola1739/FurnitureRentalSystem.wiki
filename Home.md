@@ -35,6 +35,18 @@ Log Out:
 Landing Page: 
   Est Time: 3 hours, Act. Time 5 hrs
 
+##Final Demo
+Nic:
+Adding to Furniture quantity after return:
+  Est Time: 3 hours, Act. Time 3 hrs
+
+Generating return receipts:
+  Est Time: 4 hours, Act. Time 2 hrs
+
+Not decrementing rental quantity when returns are made:
+  Est Time: 2 hours, Act. Time 4 hrs
+
+
 ## Members:
 
 Larry Jones- ljones48@my.westga.edu
