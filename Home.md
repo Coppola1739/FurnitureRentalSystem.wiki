@@ -46,6 +46,15 @@ Generating return receipts:
 Not decrementing rental quantity when returns are made:
   Est Time: 2 hours, Act. Time 4 hrs
 
+**Gavin**
+Adding SQL Query panel on admin page 
+  Est Time: 4 hours, Act. 4 hours
+
+Generating SQL queries for Final Demo
+  Est Time: 2 hours, Act. 2 hours
+
+Generating final demo artifacts
+  Est Time: 1 hour, Act. 2 hours
 
 ## Members:
 
