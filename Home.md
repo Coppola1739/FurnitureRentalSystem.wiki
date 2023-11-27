@@ -58,6 +58,17 @@ Generating SQL queries for Final Demo
 Generating final demo artifacts
   Est Time: 1 hour, Act. 2 hours
 
+**Larry:**
+
+Updating dashboard for employee
+  Est Time: 4 bours, Act. 4 hours
+
+Adding dashboard for member
+  Est Time: 2 bours, Act. 2 hours
+
+Adding logging ability for member
+  Est Time: 1 bours, Act. 1 hours
+
 ## Members:
 
 Larry Jones- ljones48@my.westga.edu
